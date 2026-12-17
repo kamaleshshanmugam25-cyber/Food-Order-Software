@@ -1,0 +1,588 @@
+/* =========================================
+   FINAL RESPONSIVE POLISH
+   ========================================= */
+
+/* ---------- TABLET ---------- */
+@media (min-width: 601px) and (max-width: 1024px) {
+
+   
+    .f2 {
+        gap: 20px;
+    }
+
+    .brand {
+        font-size: 24px;
+    }
+
+    .about1 {
+        gap: 25px;
+        padding: 30px 25px;
+    }
+
+    .containers {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 22px;
+        padding: 0 25px;
+    }
+
+    .review-context {
+        padding: 0 25px;
+    }
+
+    .review-box {
+        margin-left: 0;
+    }
+
+    .cart-view {
+        width: 400px;
+    }
+}
+
+
+/* ---------- MOBILE ---------- */
+@media (max-width: 600px) {
+
+    body {
+        overflow-x: hidden;
+    }
+
+    /* NAVBAR */
+    .nav1 {
+        /* padding: 10px 15px; */
+        height: auto;
+        min-height: 60px;
+    }
+
+    .brand {
+        font-size: 20px;
+    }
+
+    .f2 {
+        gap: 10px;
+        font-size: 13px;
+    }
+
+    .about1 {
+        padding: 25px 18px;
+        gap: 15px;
+    }
+
+    /* HERO */
+    #home {
+        min-height: auto;
+        padding: 100px 18px 50px;
+        text-align: center;
+    }
+
+    #home img {
+        
+        max-width: 320px;
+        height: auto;
+    }
+
+    /* ABOUT */
+    #about {
+        padding: 45px 18px;
+    }
+
+    .menu-about {
+        width: 100%;
+        padding: 0 5px;
+    }
+
+    .menu-about p,
+    .menu-about span {
+        line-height: 1.5;
+    }
+
+    /* MENU */
+    #menu {
+        padding: 45px 15px;
+    }
+
+    .containers {
+        width: 100%;
+        grid-template-columns: 1fr;
+        gap: 20px;
+        padding: 0;
+    }
+
+    .container1 {
+        width: 100%;
+        max-width: 380px;
+        margin: auto;
+    }
+
+    .container1 img {
+        /* width: 100%; */
+        height: auto;
+    }
+
+    .price-row {
+        width: 100%;
+    }
+
+    /* REVIEWS */
+    #review {
+        padding: 45px 15px;
+    }
+
+    .review-context {
+        width: 100%;
+        padding: 0;
+    }
+
+    .review-box {
+        margin-left: 0;
+        width: 100%;
+    }
+
+    /* CART */
+    .cart-view {
+        width: 100%;
+        max-width: 100%;
+        right: 0;
+        border-radius: 0;
+    }
+
+    .your-order {
+        padding: 18px;
+    }
+
+    .cart-item {
+        padding: 12px 5px;
+    }
+
+    .proceed-button {
+        width: 100%;
+    }
+
+    /* CHECKOUT */
+    .checkout-overlay,
+    .success-overlay {
+        padding: 10px;
+    }
+
+    .checkout-box {
+        width: 100%;
+        max-height: 95vh;
+        border-radius: 15px;
+    }
+
+    .checkout-header {
+        padding: 17px;
+    }
+
+    .checkout-section {
+        padding: 15px 17px;
+    }
+
+    .order-type {
+        grid-template-columns: 1fr;
+    }
+
+    .table-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .assignment-box {
+        margin: 0 17px;
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .payment-box {
+        margin: 5px 17px 20px;
+    }
+
+    .place-order-btn {
+        width: calc(100% - 34px);
+        margin: 0 17px 20px;
+    }
+
+    /* SUCCESS */
+    .success-box {
+        width: 100%;
+        max-width: 380px;
+        padding: 25px 18px;
+    }
+
+    /* FOOTER */
+    footer {
+        padding: 35px 18px;
+        text-align: center;
+    }
+}
+
+
+/* ---------- VERY SMALL PHONES ---------- */
+@media (max-width: 380px) {
+
+    .brand {
+        font-size: 17px;
+    }
+
+    .f2 {
+        gap: 7px;
+        font-size: 11px;
+    }
+
+    #home {
+        padding-left: 12px;
+        padding-right: 12px;
+    }
+
+    .table-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .checkout-section {
+        padding: 13px;
+    }
+
+    .assignment-box {
+        margin-left: 13px;
+        margin-right: 13px;
+    }
+
+    .payment-box {
+        margin-left: 13px;
+        margin-right: 13px;
+    }
+
+    .place-order-btn {
+        width: calc(100% - 26px);
+        margin-left: 13px;
+        margin-right: 13px;
+    }
+}/* =========================================
+   MOBILE HORIZONTAL OVERFLOW FIX
+========================================= */
+
+@media (max-width: 600px) {
+
+    html,
+    body {
+        width: 100%;
+        max-width: 100%;
+        overflow-x: hidden;
+    }
+
+    .hero {
+        width: 100%;
+        max-width: 100%;
+        overflow: hidden;
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+
+    .hero-section {
+        width: 100%;
+        max-width: 100%;
+        overflow: hidden;
+    }
+
+    .hero-head {
+        width: 100%;
+        max-width: 100%;
+        margin-left: 0;
+        font-size: 34px;
+        line-height: 1.15;
+        overflow-wrap: break-word;
+        word-wrap: break-word;
+    }
+
+    .p1,
+    .p2 {
+        width: 100%;
+        max-width: 100%;
+        margin-left: 0;
+        overflow-wrap: break-word;
+    }
+
+    .photo-container {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .photo1 {
+        max-width: 280px;
+        max-height: 280px;
+    }
+}
+/* =========================================
+   MOBILE HERO SPACE FIX
+========================================= */
+
+@media (max-width: 600px) {
+
+    .hero {
+        min-height: 600px;
+        height: auto;
+        padding-top: 10px;
+        padding-bottom: 30px;
+    }
+
+    .hero-section {
+        padding-top: 0;
+    }
+
+    .p1 {
+        padding-top: 35px;
+        margin-top: 0;
+    }
+
+    .hero-head {
+        margin-top: 10px;
+    }
+
+    .p2 {
+        margin-top: 12px;
+    }
+
+    .photo-container {
+        margin-top: 25px;
+    }
+}
+/* =========================================
+   MOBILE MY ORDERS SPACE FIX
+========================================= */
+
+@media (max-width: 600px) {
+
+    .orders-section {
+        padding: 40px 12px;
+        min-height: auto;
+    }
+
+    .orders-title {
+        margin-bottom: 25px;
+    }
+
+    .orders-title h1 {
+        font-size: 28px;
+        margin-bottom: 5px;
+    }
+
+    .orders-title p {
+        font-size: 14px;
+    }
+
+    .orders-list {
+        width: 100%;
+        gap: 15px;
+    }
+
+    .order-card {
+        width: 100%;
+        padding: 16px;
+        margin-bottom: 15px;
+        border-radius: 12px;
+    }
+
+    .order-card-header {
+        margin-bottom: 12px;
+        padding-bottom: 10px;
+        gap: 8px;
+    }
+
+    .order-card-header h3 {
+        font-size: 17px;
+    }
+
+    .order-date {
+        font-size: 11px;
+    }
+
+    .order-status-box {
+        text-align: left;
+        width: 100%;
+    }
+
+    .order-progress {
+        justify-content: flex-start;
+        margin-top: 8px;
+        gap: 5px;
+    }
+
+    .order-progress span {
+        padding: 4px 7px;
+        font-size: 9px;
+    }
+
+    .order-details {
+        margin-top: 12px;
+        margin-bottom: 10px;
+        gap: 5px;
+        line-height: 1.5;
+    }
+
+    .order-items {
+        margin: 10px 0;
+        padding-top: 10px;
+    }
+
+    .order-item {
+        padding: 6px 0;
+        font-size: 13px;
+    }
+
+    .order-total {
+        margin-top: 10px;
+        padding-top: 10px;
+        font-size: 17px;
+    }
+
+    .cancel-order-btn {
+        margin-top: 12px;
+        padding: 8px 14px;
+        font-size: 12px;
+    }
+
+    .cancelled-message {
+        margin-top: 8px;
+        padding: 8px 10px;
+        font-size: 12px;
+    }
+}/* =========================================
+   FINAL MOBILE NAVBAR WIDTH FIX
+========================================= */
+
+@media (max-width: 600px) {
+
+    .nav1 {
+        left: 0;
+        right: 0;
+        width: 100%;
+        max-width: 100%;
+        overflow: hidden;
+    }
+
+    .f2 {
+        width: 100%;
+        max-width: 100%;
+        padding: 8px 6px;
+        display: flex;
+        overflow: hidden;
+    }
+
+    .brand {
+        flex: 0 0 auto;
+        margin: 0;
+    }
+
+    .brand span {
+        font-size: 13px;
+    }
+
+    .brand small {
+        font-size: 5px;
+    }
+
+    .f1 {
+        width: 25px;
+        height: 25px;
+        font-size: 14px;
+        margin: 0 4px 0 0;
+    }
+
+    .about1 {
+        flex: 1 1 auto;
+        min-width: 0;
+        margin: 0 3px;
+        gap: 1px;
+        overflow: hidden;
+    }
+
+    .about1 .btn1 {
+        font-size: 8px;
+        padding: 2px 3px;
+        white-space: nowrap;
+    }
+
+    .cart1 {
+        flex: 0 0 60px;
+        width: 60px;
+        min-width: 60px;
+        margin: 0;
+        font-size: 9px;
+    }
+
+    .cart1 span {
+        width: 16px;
+        height: 16px;
+        margin-right: 3px;
+        font-size: 8px;
+    }
+}
+/* =========================================
+   FINAL MOBILE NAVBAR WIDTH FIX
+========================================= */
+
+@media (max-width: 600px) {
+
+    .nav1 {
+        left: 0;
+        right: 0;
+        width: 100%;
+        max-width: 100%;
+        overflow: hidden;
+    }
+
+    .f2 {
+        width: 100%;
+        max-width: 100%;
+        padding: 8px 6px;
+        display: flex;
+        overflow: hidden;
+    }
+
+    .brand {
+        flex: 0 0 auto;
+        margin: 0;
+    }
+
+    .brand span {
+        font-size: 13px;
+    }
+
+    .brand small {
+        font-size: 5px;
+    }
+
+    .f1 {
+        width: 25px;
+        height: 25px;
+        font-size: 14px;
+        margin: 0 4px 0 0;
+    }
+
+    .about1 {
+        flex: 1 1 auto;
+        min-width: 0;
+        margin: 0 3px;
+        gap: 1px;
+        overflow: hidden;
+    }
+
+    .about1 .btn1 {
+        font-size: 8px;
+        padding: 2px 3px;
+        white-space: nowrap;
+    }
+
+    .cart1 {
+        flex: 0 0 60px;
+        width: 60px;
+        min-width: 60px;
+        margin: 0;
+        font-size: 9px;
+    }
+
+    .cart1 span {
+        width: 16px;
+        height: 16px;
+        margin-right: 3px;
+        font-size: 8px;
+    }
+}

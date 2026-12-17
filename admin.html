@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Kaveri House - Admin Dashboard</title>
+
+    <link rel="stylesheet" href="admin.css">
+</head>
+
+<body>
+
+    <div class="admin-layout">
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+
+            <div class="logo">
+                <h2>Kaveri House</h2>
+                <p>Admin Panel</p>
+            </div>
+
+            <nav>
+                <button class="nav-btn active" id="dashboardBtn">
+                    Dashboard
+                </button>
+
+                <button class="nav-btn" id="ordersBtn">
+                    Orders
+                </button>
+
+                <button class="nav-btn" id="refreshBtn">
+                    Refresh Orders
+                </button>
+                <button class="nav-btn logout-btn" id="logoutBtn">Logout</button>
+                <a href="index.html" class="nav-btn home-btn">
+                    ← Back to Website
+                </a>
+            </nav>
+
+        </aside>
+
+
+        <!-- MAIN CONTENT -->
+        <main class="main-content">
+
+            <!-- TOP BAR -->
+            <header class="topbar">
+
+                <div>
+                    <h1>Admin Dashboard</h1>
+                    <p>Manage Kaveri House restaurant orders</p>
+                </div>
+
+                <button id="refreshTopBtn" class="refresh-btn">
+                    ↻ Refresh
+                </button>
+
+            </header>
+
+
+            <!-- DASHBOARD -->
+            <section id="dashboardSection">
+
+                <!-- STATISTICS -->
+                <div class="stats-grid">
+
+                    <div class="stat-card">
+                        <div class="stat-icon">📦</div>
+                        <div>
+                            <span>Total Orders</span>
+                            <strong id="totalOrders">0</strong>
+                        </div>
+                    </div>
+
+                    <div class="stat-card">
+                        <div class="stat-icon">✅</div>
+                        <div>
+                            <span>Confirmed</span>
+                            <strong id="confirmedOrders">0</strong>
+                        </div>
+                    </div>
+
+                    <div class="stat-card">
+                        <div class="stat-icon">👨‍🍳</div>
+                        <div>
+                            <span>Preparing</span>
+                            <strong id="preparingOrders">0</strong>
+                        </div>
+                    </div>
+
+                    <div class="stat-card">
+                        <div class="stat-icon">🍽️</div>
+                        <div>
+                            <span>Ready</span>
+                            <strong id="readyOrders">0</strong>
+                        </div>
+                    </div>
+
+                    <div class="stat-card">
+                        <div class="stat-icon">🚚</div>
+                        <div>
+                            <span>Delivered</span>
+                            <strong id="deliveredOrders">0</strong>
+                        </div>
+                    </div>
+
+                </div>
+
+
+                <!-- ORDERS SECTION -->
+                <section class="orders-container">
+
+                    <div class="orders-heading">
+
+                        <div>
+                            <h2>Customer Orders</h2>
+                            <p>View and manage all restaurant orders</p>
+                        </div>
+
+                    </div>
+
+
+                    <!-- SEARCH AND FILTER -->
+                    <div class="order-controls">
+
+                        <input
+                            type="text"
+                            id="searchOrders"
+                            placeholder="Search by customer, phone or order ID..."
+                        >
+
+                        <select id="statusFilter">
+
+                            <option value="all">
+                                All Orders
+                            </option>
+
+                            <option value="confirmed">
+                                Confirmed
+                            </option>
+
+                            <option value="preparing">
+                                Preparing
+                            </option>
+
+                            <option value="ready">
+                                Ready
+                            </option>
+
+                            <option value="delivered">
+                                Delivered
+                            </option>
+
+                            <option value="cancelled">
+                                Cancelled
+                            </option>
+
+                        </select>
+
+                    </div>
+
+
+                    <!-- ORDERS -->
+                    <div id="adminOrders" class="admin-orders"></div>
+
+
+                    <!-- NO ORDERS -->
+                    <div id="noAdminOrders" class="no-admin-orders">
+
+                        <div class="empty-icon">
+                            📋
+                        </div>
+
+                        <h3>No Orders Found</h3>
+
+                        <p>
+                            There are no customer orders matching your search.
+                        </p>
+
+                    </div>
+
+                </section>
+
+            </section>
+
+        </main>
+
+    </div>
+
+
+    <script src="./admin.js"></script>
+
+</body>
+</html>

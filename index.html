@@ -1,0 +1,812 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurant food ordering</title>
+    <link rel="icon" href="./images/bri.avif">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Changa+One:ital@0;1&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Bubblegum+Sans&family=Changa+One:ital@0;1&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="./responisve.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css">
+</head>
+
+<body>
+    <section class="navbar">
+        <header>
+
+            <nav class="nav1">
+
+                <div class="f2">
+
+                    <div class="brand">
+
+                        <div class="f1" id="homeletter" style="cursor: pointer;">க</div>
+                        <div class="brand-text">
+                            <span>kaveri house</span>
+                            <small>SINCE 1998 - KARAKUDI STYLE</small>
+                        </div>
+
+                        <div class="about1">
+                            <button class="btn1" id="homebtn">Home</button>
+                            <button class="btn1" id="menubtn">Menu</button>
+                            <button class="btn1" id="aboutbtn">About Us</button>
+                            <button class="btn1" id="reviewbtn">Reviews</button>
+                            <button class="btn1" id="ordersbtn">My order</button>
+                            <button id="adminLoginBtn" class="btn1">Admin Login</button>
+                        </div>
+
+                    </div>
+
+                    <button class="cart1" id="cartbtn">
+                        <i class="fa-solid fa-cart-shopping "
+                            style="color:rgb(190, 178, 178);margin-left: 10px;"></i>Cart<span id="cartnumber">0</span>
+                    </button>
+                </div>
+
+            </nav>
+        </header>
+    </section>
+
+    <main>
+        <section class="hero" id="home">
+            <div class="hero-section">
+                <p class="p1">——Dum-Cooked · Table Service · Cash on Delivery</p>
+                <h2 class="hero-head"> that's <span style="color: goldenrod;">earned</span><br>its dum since 1998.</h2>
+                <br>
+                <p class="p2">Slow-sealed clay pots, ground masalas, and a</p>
+                <p class="p2">table waiting with your name on it. Order online, pick your</p>
+                <p class="p2">table, and pay cash when it arrives — no fuss.</p>
+                <button class="btn2" id="viewbtn"><b>view menu</b></button>
+                <button class="btn3" id="our">Our Story</button>
+            </div>
+            <div class="photo-container">
+                <img src="./images/removebg.png" class="photo1">
+            </div>
+
+        </section>
+        <div class="dots"></div>
+
+        <!-- About Us-->
+        <section class="about" id="about" style="margin-left: 0px; margin-top: 0px;">
+            <div class="green1">
+                <h2 class="head2">Our Kitchen, Our World</h2>
+                <p class="para">
+                    Founded by the Murugesan family in a small Karaikudi kitchen,
+                    Kaveri House has cooked every pot the same way for over 25 years —
+                    sealed with dough, cooked on dying embers, and opened at the table.
+                </p>
+
+                <div class="stat-container">
+                    <div class=" stat"><b>25+</b><span>years of dum </span></div>
+                    <div class="stat"><b>15</b><span>Signature non-veg s</span></div>
+                    <div class="stat"><b>4.7</b><span>Average of Customer rating</span></div>
+                    <div class="stat"><b>18</b><span>Tables,Always Open </span></div>
+                </div>
+            </div>
+
+            <div class="about-us">
+                <p class="us">ABOUT US</p>
+                <h3>A Family recipe,plated for you</h3>
+                <div>
+                    <p class="para1">Kaveri House began as a single clay stove and a family recipe carried down
+                        from
+                        Karaikudi. Today, we still cook every in small batches, layer by layer, sealed under
+                        dough so the steam does the work — never rushed, never reheated.</p>
+                    <p class="para1">When you order here, you're not just getting food packed in a box. We seat you at a
+                        real table,
+                        assign a waiter to look after your order personally, and let you settle the bill in cash when
+                        your plate arrives — <b>simple, honest service</b>, the way it's always been done.</p>
+                    <p class="para1">Every dish on our menu is <b>non-vegetarian</b>, built around slow-cooked meat,
+                        hand-ground
+                        spice, and rice grown in the Kaveri delta.</p>
+
+                </div>
+            </div>
+        </section>
+        <div class="dot"></div>
+        <!-- menu card -->
+        <section class="menu" id="menu">
+            <div class="menu-about">
+                <h4>NON - VEG MENU</h4>
+                <h3>15 DUM-Cooked Signature</h3>
+                <p>Every is cooked to Order dough for that final dum.</p>
+                <span>Add What you like-table and waiter are assigned automatically at checkout</span>
+            </div>
+            <!-- first three containers-->
+            <div class="containers">
+                <div class="container1">
+                    <img class="menu-img1" src="./images/Chicken-Biryani-Recipe.jpg" id="chick-menu">
+                    <h2>Chicken Dum </h2>
+                    <p class="dt">Classic layered chicken,slow-sealed under dough.</p>
+                    <div class="tag-nonveg"></div>
+                    <hr>
+                    <div class="price-row">
+                        <p class="price1">₹100/plate</p>
+                        <button class="btn4" id="button">ADD+</button>
+                    </div>
+                </div>
+
+                <div class="container1">
+                    <img class="menu-img1" src="./images/muttton bri.webp">
+                    <h2>Mutton Spicy </h2>
+                    <p class="dt">Classic Choped Mutton,slowly cooked under flame.</p>
+                    <div class="tag-nonveg"></div>
+                    <hr>
+                    <div class="price-row">
+                        <p class="price1">₹150/plate</p>
+                        <button class="btn4" id="button1">ADD+</button>
+                    </div>
+                </div>
+
+                <div class="container1">
+                    <img class="menu-img1" src="./images/chicken gravy.png">
+                    <h2>Chicken Gravy</h2>
+                    <p class="dt">Indian Style Gravy.</p>
+                    <div class="tag-nonveg"></div>
+                    <hr>
+                    <div class="price-row">
+                        <p class="price1">₹120/plate</p>
+                        <button class="btn4" id="button2">ADD+</button>
+                    </div>
+                </div>
+
+                <!-- second containers-->
+
+                <div class="container1">
+                    <img class="menu-img1" src="./images/chick65.webp">
+                    <h2>Spicy Chicken-65</h2>
+                    <p class="dt">Jucicy and Tenderd chicken-65.</p>
+                    <div class="tag-nonveg"></div>
+                    <hr>
+                    <div class="price-row">
+                        <p class="price1">₹90/plate</p>
+                        <button class="btn4" id="button3">ADD+</button>
+                    </div>
+                </div>
+
+                <div class="container1">
+                    <img class="menu-img1" src="./images/muttonleg.webp">
+                    <h2>Full Mutton Leg and Tie</h2>
+                    <p class="dt">Layered of Mutton tie piece.</p>
+                    <div class="tag-nonveg"></div>
+                    <hr>
+                    <div class="price-row">
+                        <p class="price1">₹170/plate</p>
+                        <button class="btn4" id="button4">ADD+</button>
+                    </div>
+                </div>
+
+
+                <div class="container1">
+                    <img class="menu-img1" src="./images/fish.webp">
+                    <h2>Classic Fish Fry</h2>
+                    <p class="dt">Classic layered fish fry,slow-sealed under dough.</p>
+                    <div class="tag-nonveg"></div>
+                    <hr>
+                    <div class="price-row">
+                        <p class="price1">₹50/plate</p>
+                        <button class="btn4" id="button5">ADD+</button>
+                    </div>
+                </div>
+
+                <!-- 7 -->
+                <div class="container1">
+                    <img class="menu-img1" src="./images/Chicken-Biryani-Recipe.jpg">
+                    <h2>Chicken Biryani</h2>
+                    <p class="dt">Aromatic rice layered with tender chicken and spices.</p>
+                    <div class="tag-nonveg"></div>
+                    <hr>
+                    <div class="price-row">
+                        <p class="price1">₹140/plate</p>
+                        <button class="btn4" id="button6">ADD+</button>
+                    </div>
+                </div>
+
+                <!-- 8 -->
+                <div class="container1">
+                    <img class="menu-img1" src="./images/muttton bri.webp">
+                    <h2>Mutton Biryani</h2>
+                    <p class="dt">Tender mutton cooked with fragrant dum rice.</p>
+                    <div class="tag-nonveg"></div>
+                    <hr>
+                    <div class="price-row">
+                        <p class="price1">₹180/plate</p>
+                        <button class="btn4" id="button7">ADD+</button>
+                    </div>
+                </div>
+
+                <!-- 9 -->
+                <div class="container1">
+                    <img class="menu-img1" src="./images/bri.avif">
+                    <h2>Chicken Pepper Fry</h2>
+                    <p class="dt">Tender chicken tossed with pepper and traditional spices.</p>
+                    <div class="tag-nonveg"></div>
+                    <hr>
+                    <div class="price-row">
+                        <p class="price1">₹110/plate</p>
+                        <button class="btn4" id="button8">ADD+</button>
+                    </div>
+                </div>
+
+                <!-- 10 -->
+                <div class="container1">
+                    <img class="menu-img1" src="./images/muttton bri.webp">
+                    <h2>Mutton Pepper Fry</h2>
+                    <p class="dt">Spicy mutton pieces cooked with black pepper.</p>
+                    <div class="tag-nonveg"></div>
+                    <hr>
+                    <div class="price-row">
+                        <p class="price1">₹160/plate</p>
+                        <button class="btn4" id="button9">ADD+</button>
+                    </div>
+                </div>
+
+                <!-- 11 -->
+                <div class="container1">
+                    <img class="menu-img1" src="./images/muttonleg.webp">
+                    <h2>Chicken Lollipop</h2>
+                    <p class="dt">Crispy chicken lollipop with a spicy masala coating.</p>
+                    <div class="tag-nonveg"></div>
+                    <hr>
+                    <div class="price-row">
+                        <p class="price1">₹130/plate</p>
+                        <button class="btn4" id="button10">ADD+</button>
+                    </div>
+                </div>
+
+                <!-- 12 -->
+                <div class="container1">
+                    <img class="menu-img1" src="./images/muttonleg.webp">
+                    <h2>Spicy Prawn Fry</h2>
+                    <p class="dt">Fresh prawns fried with aromatic South Indian spices.</p>
+                    <div class="tag-nonveg"></div>
+                    <hr>
+                    <div class="price-row">
+                        <p class="price1">₹150/plate</p>
+                        <button class="btn4" id="button11">ADD+</button>
+                    </div>
+                </div>
+
+                <!-- 13 -->
+                <div class="container1">
+                    <img class="menu-img1" src="./images/fish.webp">
+                    <h2>Fish Curry</h2>
+                    <p class="dt">Traditional fish curry prepared with rich spices.</p>
+                    <div class="tag-nonveg"></div>
+                    <hr>
+                    <div class="price-row">
+                        <p class="price1">₹120/plate</p>
+                        <button class="btn4" id="button12">ADD+</button>
+                    </div>
+                </div>
+
+                <!-- 14 -->
+                <div class="container1">
+                    <img class="menu-img1" src="./images/chicken gravy.png">
+                    <h2>Mutton Curry</h2>
+                    <p class="dt">Slow-cooked mutton in a rich traditional gravy.</p>
+                    <div class="tag-nonveg"></div>
+                    <hr>
+                    <div class="price-row">
+                        <p class="price1">₹160/plate</p>
+                        <button class="btn4" id="button13">ADD+</button>
+                    </div>
+                </div>
+
+                <!-- 15 -->
+                <div class="container1">
+                    <img class="menu-img1" src="./images/chick65.webp">
+                    <h2>Chicken Fry</h2>
+                    <p class="dt">Crispy chicken pieces seasoned with house spices.</p>
+                    <div class="tag-nonveg"></div>
+                    <hr>
+                    <div class="price-row">
+                        <p class="price1">₹100/plate</p>
+                        <button class="btn4" id="button14">ADD+</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- review -->
+        <section class="review-card" id="review">
+
+            <div class="review">
+                <h4>WHAT GUEST SAY</h4>
+                <h3>Review from our Tables</h3>
+                <p>Real feedback from diners who had their iryani served fresh,hot,and</p>
+                <span>dum-selected at our tables.</span>
+            </div>
+            <div class="review-context">
+                <div class="review-box">
+                    <span class="star">★★★★★</span>
+                    <p class="review-content" style="padding-top: 10px;">"Loved the ambur chicken slightlt spicy but
+                        full of flavour table serivce was quick"</p>
+                    <h2 class="reviewer">Deepa s</h2>
+                    <p class="from">Table11</p>
+                </div>
+
+                <div class="review-box">
+                    <span class="star">★★★★</span>
+                    <p class="review-content" style="padding-top: 10px;">"Every Food are Excellent and Owner are good
+                        person and table serivce was quick"</p>
+                    <h2 class="reviewer">Nithi</h2>
+                    <p class="from">Table-4 Regular customer</p>
+                </div>
+
+                <div class="review-box">
+                    <span class="star">★★★★★</span>
+                    <p class="review-content" style="padding-top: 10px;">"Excellent at chicken gray slightlt spicy but
+                        full of flavour table serivce was quick"</p>
+                    <h2 class="reviewer">Praveenaa </h2>
+                    <p class="from">Home Deviliery</p>
+                </div>
+
+                <div class="review-box">
+                    <span class="star">★★★★</span>
+                    <p class="review-content" style="padding-top: 10px;">"Chicken 65 are Wonderfull and good at
+                        everthing of flavour table serivce was quick"</p>
+                    <h2 class="reviewer">Gopi</h2>
+                    <p class="from">Table02</p>
+                </div>
+
+                <div class="review-box">
+                    <span class="star">★★★★</span>
+                    <p class="review-content" style="padding-top: 10px;">"Chicken 65 are Wonderfull and good at
+                        everthing of flavour table serivce was quick"</p>
+                    <h2 class="reviewer">gv</h2>
+                    <p class="from">Home Deviliery</p>
+                </div>
+
+                <div class="review-box" style="margin-bottom:30px ;">
+                    <span class="star">★★★★</span>
+                    <p class="review-content" style="padding-top: 10px;">"Chicken 65 are Wonderfull and good at
+                        everthing of flavour table serivce was quick"</p>
+                    <h2 class="reviewer">Mani</h2>
+                    <p class="from">Table08</p>
+                </div>
+
+
+            </div>
+        </section>
+        <div class="dot"></div>
+        <!-- =========================
+     CART BOX
+========================= -->
+
+        <div class="blur" id="blur"></div>
+
+        <div class="cart-view" id="cartView1">
+
+            <!-- CART HEADER -->
+            <div class="your-order">
+                <p>Your Order</p>
+
+                <i class="fa-solid fa-xmark" id="closebtn"></i>
+            </div>
+
+
+            <!-- EMPTY CART -->
+            <div class="empty">
+
+                <img src="./images/plate.webp" class="plate-img" id="plate-fa">
+
+                <p class="empty-cart">
+                    Your cart is empty.<br>
+                    Add a biryani to get started!
+                </p>
+
+            </div>
+
+
+            <!-- CART ITEMS -->
+            <div class="cart-items" id="cart-items">
+            </div>
+
+
+            <!-- CART SUMMARY -->
+            <div class="cart-summary">
+
+                <hr class="line">
+
+                <div class="carr-value">
+                    <p>Items</p>
+                    <p class="items-number">₹0</p>
+                </div>
+
+                <div class="carr-value">
+                    <p>Charges & Tax</p>
+                    <p class="items-number">₹0</p>
+                </div>
+
+                <div class="carr-value total-row">
+                    <p class="total">Total</p>
+                    <p class="items-number total">₹0</p>
+                </div>
+
+                <!-- CHECKOUT BUTTON -->
+                <button class="proceed-button" id="checkoutBtn">
+                    Proceed to Checkout
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <!-- =========================
+     CHECKOUT
+========================= -->
+
+        <div class="checkout-overlay" id="checkoutOverlay">
+
+            <div class="checkout-box">
+
+                <!-- CHECKOUT HEADER -->
+                <div class="checkout-header">
+
+                    <div>
+                        <p>CHECKOUT</p>
+                        <h2>Complete Your Order</h2>
+                    </div>
+
+                    <i class="fa-solid fa-xmark" id="closeCheckout">
+                    </i>
+
+                </div>
+
+
+                <form id="checkoutForm">
+
+                    <!-- CUSTOMER DETAILS -->
+                    <div class="checkout-section">
+
+                        <h3>Customer Details</h3>
+
+                        <label for="customerName">
+                            Full Name
+                        </label>
+
+                        <input type="text" id="customerName" placeholder="Enter your name" required>
+
+
+                        <label for="customerPhone">
+                            Phone Number
+                        </label>
+
+                        <input type="tel" id="customerPhone" placeholder="Enter phone number" pattern="[0-9]{10}"
+                            maxlength="10" required>
+
+                    </div>
+
+
+                    <!-- ORDER TYPE -->
+                    <div class="checkout-section">
+
+                        <h3>Order Type</h3>
+
+                        <div class="order-type">
+
+                            <label class="type-card">
+
+                                <input type="radio" name="orderType" value="dinein" checked>
+
+                                <span>
+
+                                    <i class="fa-solid fa-utensils"></i>
+
+                                    <b>Dine-in</b>
+
+                                    <small>
+                                        Eat at our restaurant
+                                    </small>
+
+                                </span>
+
+                            </label>
+
+
+                            <label class="type-card">
+
+                                <input type="radio" name="orderType" value="delivery">
+
+                                <span>
+
+                                    <i class="fa-solid fa-motorcycle"></i>
+
+                                    <b>Home Delivery</b>
+
+                                    <small>
+                                        Deliver to your address
+                                    </small>
+
+                                </span>
+
+                            </label>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- DINE IN -->
+                    <div class="checkout-section" id="dineInSection">
+
+                        <h3>Select Table</h3>
+
+                        <div class="table-grid" id="tableGrid">
+
+                            <button type="button" class="table-btn" data-table="1">
+                                1
+                            </button>
+
+                            <button type="button" class="table-btn" data-table="2">
+                                2
+                            </button>
+
+                            <button type="button" class="table-btn" data-table="3">
+                                3
+                            </button>
+
+                            <button type="button" class="table-btn" data-table="4">
+                                4
+                            </button>
+
+                            <button type="button" class="table-btn" data-table="5">
+                                5
+                            </button>
+
+                            <button type="button" class="table-btn" data-table="6">
+                                6
+                            </button>
+
+                            <button type="button" class="table-btn" data-table="7">
+                                7
+                            </button>
+
+                            <button type="button" class="table-btn" data-table="8">
+                                8
+                            </button>
+
+                            <button type="button" class="table-btn" data-table="9">
+                                9
+                            </button>
+
+                            <button type="button" class="table-btn" data-table="10">
+                                10
+                            </button>
+
+                            <button type="button" class="table-btn" data-table="11">
+                                11
+                            </button>
+
+                            <button type="button" class="table-btn" data-table="12">
+                                12
+                            </button>
+
+                        </div>
+
+
+                        <p class="selected-table" id="selectedTable">
+                            Please select a table
+                        </p>
+
+                    </div>
+
+
+                    <!-- DELIVERY -->
+                    <div class="checkout-section" id="deliverySection" style="display:none;">
+
+                        <h3>Delivery Address</h3>
+
+                        <textarea id="deliveryAddress" rows="4" placeholder="Enter your complete delivery address">
+                </textarea>
+
+                    </div>
+
+
+                    <!-- ASSIGNMENT -->
+                    <div class="assignment-box">
+
+                        <div>
+
+                            <span>
+                                Assigned Waiter
+                            </span>
+
+                            <strong id="assignedWaiter">
+                                Will be assigned
+                            </strong>
+
+                        </div>
+
+
+                        <div id="checkoutTableInfo">
+
+                            <span>
+                                Table
+                            </span>
+
+                            <strong id="checkoutTable">
+                                Not selected
+                            </strong>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- ORDER SUMMARY -->
+                    <div class="checkout-section">
+
+                        <h3>Order Summary</h3>
+
+                        <div id="checkoutSummary"></div>
+
+                        <div class="checkout-total">
+
+                            <span>Total</span>
+
+                            <strong id="checkoutTotal">
+                                ₹0
+                            </strong>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- PAYMENT -->
+                    <div class="payment-box">
+
+                        <i class="fa-solid fa-money-bill-wave"></i>
+
+                        <div>
+
+                            <b>Cash Payment</b>
+
+                            <span>
+                                Pay when your food arrives / at your table
+                            </span>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- PLACE ORDER -->
+                    <button type="submit" class="place-order-btn">
+
+                        Place Order
+
+                    </button>
+
+                </form>
+
+            </div>
+
+        </div>
+
+
+        <!-- =========================
+     ORDER SUCCESS
+========================= -->
+
+        <div class="success-overlay" id="successOverlay">
+
+            <div class="success-box">
+
+                <div class="success-icon">
+
+                    <i class="fa-solid fa-check"></i>
+
+                </div>
+
+
+                <h2>Order Confirmed!</h2>
+
+                <p>
+                    Your order has been successfully placed.
+                </p>
+
+
+                <div class="order-id">
+
+                    Order ID:
+                    <strong id="orderId"></strong>
+
+                </div>
+
+
+                <div class="success-details">
+
+                    <p>
+
+                        <span>Customer</span>
+
+                        <b id="successCustomer"></b>
+
+                    </p>
+
+
+                    <p>
+
+                        <span>Order Type</span>
+
+                        <b id="successType"></b>
+
+                    </p>
+
+
+                    <p id="successTableRow">
+
+                        <span>Table</span>
+
+                        <b id="successTable"></b>
+
+                    </p>
+
+
+                    <p>
+
+                        <span>Waiter</span>
+
+                        <b id="successWaiter"></b>
+
+                    </p>
+
+
+                    <p>
+
+                        <span>Total</span>
+
+                        <b id="successTotal"></b>
+
+                    </p>
+
+                </div>
+
+
+                <button class="success-close-btn" id="successClose">
+
+                    Done
+
+                </button>
+
+            </div>
+
+        </div>
+
+        </section>
+        <!-- ================= MY ORDERS ================= -->
+
+<section id="orders" class="orders-section">
+
+    <div class="orders-title">
+        <h1>My Orders</h1>
+        <p>View your previous Kaveri House orders</p>
+    </div>
+
+    <div id="ordersList" class="orders-list">
+        <!-- Orders will appear here using JavaScript -->
+    </div>
+
+    <div id="noOrders" class="no-orders">
+        <h3>No Orders Yet</h3>
+        <p>You haven't placed any orders yet.</p>
+    </div>
+
+</section>
+        <footer>
+            <p><span>Kaveri House</span>-42 Big Street,Karaikudi,Tamil Nadu.Open 11 AM-11 PM daily</p>
+            <p>dine-in table assignment-water service=cash on delivery avaliable</p>
+        </footer>
+        <script src="script.js"></script>
+</body>
+
+</html>
